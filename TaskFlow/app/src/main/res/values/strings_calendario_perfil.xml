@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Calendario -->
+    <string name="ttl_calendario">Calendario</string>
+    <string name="cal_vista_mes">Mes</string>
+    <string name="cal_vista_semana">Semana</string>
+    <string name="cal_hoy">Hoy</string>
+    <string name="cal_tareas_del_dia">Tareas del día</string>
+    <string name="cal_en_curso">En curso</string>
+    <string name="cal_sin_tareas">No hay tareas para este día.</string>
+    <string name="cal_anterior">Anterior</string>
+    <string name="cal_siguiente">Siguiente</string>
+    <string name="cal_hora">%1$s hrs</string>
+
+    <!-- Perfil -->
+    <string name="ttl_perfil">Perfil</string>
+    <string name="perfil_nombre_vacio">Tu nombre</string>
+    <string name="perfil_matricula">Matrícula: %1$s</string>
+    <string name="perfil_editar">Editar perfil</string>
+    <string name="perfil_progreso">Progreso de tus tareas</string>
+    <string name="perfil_entregadas">Entregadas</string>
+    <string name="perfil_activas">Activas</string>
+    <string name="perfil_rendimiento">RENDIMIENTO POR MATERIA</string>
+    <string name="perfil_sin_rendimiento">Aún no hay materias con tareas.</string>
+    <string name="perfil_config">Configuración General</string>
+    <string name="perfil_borrar_titulo">Borrar datos</string>
+    <string name="perfil_borrar_desc">Eliminar todas las materias y tareas.</string>
+    <string name="dlg_borrar_titulo">¿Borrar todos los datos?</string>
+    <string name="dlg_borrar_mensaje">Se eliminarán todas tus materias y tareas. Esta acción no se puede deshacer.</string>
+    <string name="accion_borrar">Borrar</string>
+
+    <string name="perfil_form_titulo">Editar perfil</string>
+    <string name="perfil_form_nombre">Nombre</string>
+    <string name="perfil_form_carrera">Carrera</string>
+    <string name="perfil_form_periodo">Periodo (por ejemplo, 5° cuatrimestre)</string>
+    <string name="perfil_form_matricula">Matrícula</string>
+
+    <!-- Saludo de la pantalla Materias cuando aún no hay nombre de perfil -->
+    <string name="lbl_saludo_sin_nombre">¡Hola!</string>
+</resources>

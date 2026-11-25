@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Filtro de prioridad y de fecha en el filtro de Tareas -->
+    <string name="prio_alta">Alta</string>
+    <string name="prio_media">Media</string>
+    <string name="prio_baja">Baja</string>
+    <string name="filtro_fecha_limite">Fecha límite</string>
+
+    <!-- Administrar colores propios -->
+    <string name="chip_colores_editar">Editar colores</string>
+    <string name="dlg_colores_titulo">Mis colores</string>
+    <string name="dlg_color_editar_titulo">Editar color</string>
+    <string name="cd_editar_color">Editar color</string>
+    <string name="cd_eliminar_color">Eliminar color</string>
+    <string name="err_color_repetido">Ese color ya está en tu lista</string>
+</resources>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pantalla de bienvenida -->
+    <string name="bienvenida_lema">Organiza tus materias y tareas</string>
+
+    <!-- Pantalla de términos y condiciones -->
+    <string name="terminos_titulo">Términos y condiciones</string>
+    <string name="terminos_subtitulo">Léelos con calma antes de continuar.</string>
+    <string name="terminos_acepto">He leído y acepto los términos y condiciones</string>
+    <string name="terminos_no_acepto">No acepto</string>
+    <string name="terminos_continuar">Continuar</string>
+
+    <string name="terminos_intro">Al usar TaskFlow aceptas lo que se explica a continuación. Si no estás de acuerdo con alguna parte, no podrás usar la aplicación.</string>
+
+    <string name="terminos_s1_titulo">1. Qué es TaskFlow</string>
+    <string name="terminos_s1_texto">TaskFlow es una aplicación para organizar tus materias, tareas, fechas límite y recordatorios. Funciona en tu propio dispositivo y no necesita una cuenta ni conexión a internet.</string>
+
+    <string name="terminos_s2_titulo">2. Uso permitido</string>
+    <string name="terminos_s2_texto">Puedes usar la aplicación de forma personal y gratuita para organizar tus actividades escolares o cualquier otra actividad. No debes usarla para fines ilegales, ni copiar, modificar o distribuir la aplicación sin permiso de su desarrollador.</string>
+
+    <string name="terminos_s3_titulo">3. Tu información</string>
+    <string name="terminos_s3_texto">Lo que escribes en la aplicación (materias, tareas, categorías, colores y los datos de tu perfil) se guarda solo en tu dispositivo. Tú decides qué escribir y puedes borrarlo cuando quieras desde Perfil, con la opción Borrar datos. Cómo se tratan tus datos personales se explica en el Aviso de privacidad.</string>
+
+    <string name="terminos_s4_titulo">4. Recordatorios y notificaciones</string>
+    <string name="terminos_s4_texto">Para avisarte necesitamos tu permiso de notificaciones. La hora exacta de los avisos depende de tu teléfono: el ahorro de batería, el modo No molestar o los permisos de la aplicación pueden retrasarlos o impedirlos. Por eso no los tomes como tu único medio para recordar una entrega.</string>
+
+    <string name="terminos_s5_titulo">5. Responsabilidad</string>
+    <string name="terminos_s5_texto">TaskFlow se ofrece tal como está, sin garantía de que funcione siempre sin errores. Su desarrollador no se hace responsable por tareas no entregadas, avisos que no llegaron o información perdida (por ejemplo, al borrar los datos, desinstalar la aplicación o cambiar de teléfono). Revisa siempre tus fechas importantes.</string>
+
+    <string name="terminos_s6_titulo">6. Propiedad de la aplicación</string>
+    <string name="terminos_s6_texto">La aplicación, su diseño y su código pertenecen a su desarrollador. TaskFlow se creó con fines académicos.</string>
+
+    <string name="terminos_s7_titulo">7. Cambios a estos términos</string>
+    <string name="terminos_s7_texto">Estos términos pueden cambiar. Si cambian de forma importante, te los mostraremos de nuevo para que los aceptes.</string>
+
+    <!-- Aviso de privacidad -->
+    <string name="aviso_titulo">Aviso de privacidad</string>
+    <string name="aviso_aceptar">Acepto y entrar</string>
+    <string name="aviso_intro">Tu privacidad es importante. Este aviso explica qué datos usa TaskFlow y para qué.</string>
+
+    <string name="aviso_s1_titulo">Qué datos se guardan</string>
+    <string name="aviso_s1_texto">Los datos que escribes en tu Perfil (nombre, carrera, periodo y matrícula) y la información de tus materias y tareas.</string>
+
+    <string name="aviso_s2_titulo">Para qué se usan</string>
+    <string name="aviso_s2_texto">Solo para mostrarte tu información dentro de la aplicación: el saludo, tu perfil, tus estadísticas y los recordatorios. No se usan para ningún otro propósito.</string>
+
+    <string name="aviso_s3_titulo">Confidencialidad</string>
+    <string name="aviso_s3_texto">Tus datos son confidenciales. Se guardan únicamente en tu dispositivo, no se envían a ningún servidor, no se venden y no se comparten con terceros.</string>
+
+    <string name="aviso_s4_titulo">Copia de seguridad de Android</string>
+    <string name="aviso_s4_texto">Si tienes activada la copia de seguridad de Android, el sistema puede respaldar los datos de la aplicación en tu cuenta de Google. Eso lo controla tu teléfono, no TaskFlow.</string>
+
+    <string name="aviso_s5_titulo">Tu control</string>
+    <string name="aviso_s5_texto">Puedes editar tu perfil cuando quieras y borrar todas tus materias y tareas desde Perfil, con la opción Borrar datos. Si desinstalas la aplicación, los datos guardados en tu dispositivo se eliminan.</string>
+</resources>

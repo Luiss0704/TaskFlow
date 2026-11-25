@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Generales -->
+    <string name="accion_editar">Editar</string>
+    <string name="accion_listo">Listo</string>
+    <string name="cd_editar">Editar</string>
+    <string name="cd_filtrar">Filtrar</string>
+    <string name="cd_cerrar_busqueda">Cerrar búsqueda</string>
+    <string name="msg_sin_resultados">No se encontraron resultados.</string>
+    <string name="buscar_materias_hint">Buscar por nombre o categoría</string>
+    <string name="buscar_tareas_hint">Buscar por tarea o materia</string>
+
+    <!-- Formularios -->
+    <string name="form_materia_editar">Editar materia</string>
+    <string name="form_tarea_editar">Editar tarea</string>
+    <string name="cat_sin_categoria">Sin categoría</string>
+    <string name="chip_categoria_editar">Editar categorías</string>
+    <string name="dlg_categorias_titulo">Categorías</string>
+    <string name="dlg_categoria_editar_titulo">Editar categoría</string>
+    <string name="dlg_categoria_eliminar_titulo">¿Eliminar la categoría “%1$s”?</string>
+    <string name="dlg_categoria_eliminar_mensaje">Las materias que la usan quedarán sin categoría.</string>
+    <string name="cd_editar_categoria">Editar categoría</string>
+    <string name="cd_eliminar_categoria">Eliminar categoría</string>
+    <string name="cd_agregar_color">Agregar color</string>
+    <string name="dlg_color_titulo">Elegir un color</string>
+    <string name="dlg_color_rojo">Rojo</string>
+    <string name="dlg_color_verde">Verde</string>
+    <string name="dlg_color_azul">Azul</string>
+
+    <!-- Filtros de Tareas -->
+    <string name="filtro_titulo">Filtrar tareas</string>
+    <string name="filtro_prioridad">Prioridad</string>
+    <string name="filtro_categoria">Categoría</string>
+    <string name="filtro_materia">Materia</string>
+    <string name="filtro_limpiar">Limpiar filtros</string>
+    <string name="urg_vencidas">Vencidas</string>
+    <string name="urg_hoy">Hoy</string>
+    <string name="urg_manana">Mañana</string>
+    <string name="urg_semana">Dentro de una semana</string>
+    <string name="urg_dos_semanas">Dentro de dos semanas</string>
+    <string name="urg_tres_semanas">Dentro de tres semanas</string>
+    <string name="urg_un_mes">Dentro de un mes</string>
+    <string name="urg_mas_adelante">Más adelante</string>
+
+    <!-- Recordatorios -->
+    <string name="rec_1_dia">1 día antes</string>
+    <string name="perm_notif_denegado">Sin el permiso de notificaciones no podremos avisarte. Puedes activarlo en los ajustes de la app.</string>
+    <string name="notif_canal_nombre">Recordatorios de tareas</string>
+    <string name="notif_canal_desc">Avisos antes de la fecha límite de tus tareas</string>
+    <string name="notif_titulo">Recordatorio: %1$s</string>
+    <string name="notif_texto">Vence %1$s (%2$s hrs) · %3$s</string>
+    <string name="notif_en_5_min">en 5 minutos</string>
+    <string name="notif_en_15_min">en 15 minutos</string>
+    <string name="notif_en_30_min">en 30 minutos</string>
+    <string name="notif_en_1_hora">en 1 hora</string>
+    <string name="notif_manana">mañana</string>
+    <string name="notif_en_n_min">en %1$d minutos</string>
+</resources>

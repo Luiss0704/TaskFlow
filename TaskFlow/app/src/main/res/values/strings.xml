@@ -1,0 +1,132 @@
+<resources>
+    <string name="app_name">TaskFlow</string>
+    <!-- Comunes -->
+    <string name="btn_nueva">Nueva</string>
+    <string name="chip_todas">Todas</string>
+    <string name="cd_perfil">Perfil de usuario</string>
+    <string name="cd_buscar">Buscar</string>
+    <string name="cd_calendario">Ver calendario</string>
+    <string name="cd_mas_opciones">Más opciones</string>
+    <string name="cd_adjunto">Archivo adjunto</string>
+
+    <!-- Barra inferior -->
+    <string name="nav_materias">Materias</string>
+    <string name="nav_tareas">Tareas</string>
+    <string name="nav_calendario">Calendario</string>
+    <string name="nav_perfil">Perfil</string>
+
+    <!-- Pantalla 1: Panel principal -->
+    <string name="lbl_materias">Materias</string>
+    <string name="usuario_nombre">Ariana</string>
+    <string name="lbl_saludo">¡Hola, %1$s!</string>
+    <string name="chip_ciencias">Ciencias</string>
+    <string name="chip_matematicas">Matemáticas</string>
+    <string name="chip_programacion">Programación</string>
+    <string name="lbl_mis_asignaturas">Mis Asignaturas</string>
+    <string name="lbl_en_curso">%1$d en curso</string>
+    <string name="lbl_avance">Avance</string>
+    <string name="lbl_porcentaje">%1$d%%</string>
+    <string name="lbl_pendientes_corto">%1$d pend.</string>
+    <string name="lbl_al_dia">Al día</string>
+
+    <string name="materia_calculo_integral">Cálculo Integral</string>
+    <string name="materia_fisica_mecanica">Física Mecánica</string>
+    <string name="materia_aplicaciones_web">Aplicaciones Web</string>
+    <string name="materia_quimica_general">Química General</string>
+    <string name="materia_algebra_lineal">Álgebra Lineal</string>
+    <string name="materia_estructura_datos">Estructura de datos</string>
+
+    <string name="entrega_taller_3_manana">Taller 3 (Mañana)</string>
+    <string name="entrega_informe_lab_2">Informe Lab 2</string>
+    <string name="entrega_proyecto_final">Proyecto Final</string>
+    <string name="entrega_cuestionario_4">Cuestionario 4</string>
+    <string name="entrega_guia_ejercicios">Guía de Ejercicios</string>
+
+    <!-- Pantalla 2: Detalle de materia -->
+    <string name="ttl_detalle_materia">Detalle De Materia</string>
+    <string name="chip_pendientes">Pendientes</string>
+    <string name="chip_completadas">Completadas</string>
+    <string name="prioridad_alta">Alta Prioridad</string>
+    <string name="prioridad_media">Media Prioridad</string>
+    <string name="prioridad_baja">Baja Prioridad</string>
+    <string name="estado_entregado">Entregado a tiempo</string>
+
+    <string name="tarea_1_titulo">Taller 3: Integrales por Partes</string>
+    <string name="tarea_1_fecha">Mañana, 23:59 hrs</string>
+    <string name="tarea_2_titulo">Lectura Capítulo 5: Sustitución Trigonométrica</string>
+    <string name="tarea_2_fecha">Jueves 15 de Octubre</string>
+    <string name="tarea_3_titulo">Entrega de Ejercicios en Google Classroom</string>
+    <string name="tarea_3_fecha">Viernes 16 de Octubre, 18:00 hrs</string>
+    <string name="tarea_4_titulo">Preparación Examen Parcial 2</string>
+    <string name="tarea_4_fecha">Lunes 19 de Octubre, 08:00 hrs</string>
+    <string name="tarea_5_titulo">Taller 2: Métodos de Integración</string>
+    <string name="tarea_5_fecha">Completada ayer</string>
+
+    <!-- Paso 2: acciones y formularios -->
+    <string name="accion_guardar">Guardar</string>
+    <string name="accion_cancelar">Cancelar</string>
+    <string name="accion_aceptar">Aceptar</string>
+    <string name="accion_eliminar">Eliminar</string>
+    <string name="cd_volver">Volver</string>
+
+    <string name="msg_sin_materias">Aún no tienes materias. Toca “Nueva” para agregar una.</string>
+    <string name="msg_sin_tareas">No hay tareas en esta vista.</string>
+    <string name="lbl_sin_tareas">No hay tareas</string>
+    <string name="estado_completada">Completada</string>
+
+    <string name="form_materia_titulo">Nueva materia</string>
+    <string name="form_materia_nombre">Nombre de la materia</string>
+    <string name="form_materia_docente">Docente</string>
+    <string name="form_materia_categoria">Categoría</string>
+    <string name="form_materia_color">Color</string>
+
+    <string name="form_tarea_titulo">Nueva tarea</string>
+    <string name="form_tarea_nombre">Título</string>
+    <string name="form_tarea_descripcion">Descripción (opcional)</string>
+    <string name="form_tarea_fecha">Fecha límite</string>
+    <string name="form_tarea_hora">Hora límite</string>
+    <string name="form_tarea_prioridad">Prioridad</string>
+    <string name="form_tarea_recordatorio">Activar recordatorio</string>
+    <string name="form_tarea_aviso">Avisar con anticipación</string>
+
+    <string name="rec_5_min">5 min antes</string>
+    <string name="rec_15_min">15 min antes</string>
+    <string name="rec_30_min">30 min antes</string>
+    <string name="rec_60_min">1 hora antes</string>
+
+    <string name="fecha_hoy">Hoy, %1$s hrs</string>
+    <string name="fecha_manana">Mañana, %1$s hrs</string>
+    <string name="fecha_general">%1$s, %2$s hrs</string>
+
+    <!-- Paso 3: Tareas global, fechas, categorías y selección -->
+    <string name="ttl_tareas">Tareas</string>
+    <string name="ttl_todas_las_tareas">Todas las tareas</string>
+
+    <string name="fecha_cualquiera">Cualquier fecha</string>
+    <string name="fecha_filtro_hoy">Hoy</string>
+    <string name="fecha_filtro_semana">Esta semana</string>
+    <string name="fecha_filtro_mes">Este mes</string>
+    <string name="fecha_filtro_rango">Elegir rango</string>
+    <string name="fecha_rango_resumen">%1$s al %2$s</string>
+
+    <string name="form_tarea_materia">Materia</string>
+    <string name="form_tarea_sin_materias">Primero crea una materia en la sección Materias.</string>
+
+    <string name="chip_categoria_nueva">Nueva categoría</string>
+    <string name="dlg_categoria_titulo">Nueva categoría</string>
+    <string name="dlg_categoria_nombre">Nombre de la categoría</string>
+    <string name="err_categoria_repetida">Ya existe una categoría con ese nombre</string>
+
+    <string name="cd_cerrar_seleccion">Cancelar selección</string>
+    <string name="cd_eliminar_seleccion">Eliminar seleccionadas</string>
+    <string name="dlg_eliminar_mensaje">Se borrarán también todas sus tareas. Esta acción no se puede deshacer.</string>
+
+    <plurals name="lbl_seleccionadas">
+        <item quantity="one">%1$d seleccionada</item>
+        <item quantity="other">%1$d seleccionadas</item>
+    </plurals>
+    <plurals name="dlg_eliminar_titulo">
+        <item quantity="one">¿Eliminar %1$d materia?</item>
+        <item quantity="other">¿Eliminar %1$d materias?</item>
+    </plurals>
+</resources>

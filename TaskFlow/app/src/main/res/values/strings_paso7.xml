@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_tarea_fecha_pasada">Elige una fecha y una hora que todavía no hayan pasado.</string>
+</resources>
