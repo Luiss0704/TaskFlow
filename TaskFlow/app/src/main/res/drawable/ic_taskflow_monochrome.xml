@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Tarjeta (solo contorno) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M40,29H68A7,7 0 0 1 75,36V72A7,7 0 0 1 68,79H40A7,7 0 0 1 33,72V36A7,7 0 0 1 40,29Z"
+        android:strokeColor="#000000"
+        android:strokeWidth="4" />
+
+    <!-- Palomita -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M40,44L47,51L60,37"
+        android:strokeColor="#000000"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Renglones -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M40,62L68,62"
+        android:strokeColor="#000000"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M40,71L58,71"
+        android:strokeColor="#000000"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round" />
+</vector>
